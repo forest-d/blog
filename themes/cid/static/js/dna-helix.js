@@ -50,8 +50,7 @@ const CONFIG = {
     hiddenBelow: 641
 };
 
-// Octopus vulgaris genome, chromosome 5
-const FASTA_HEADER = '>emb|OX597818.1|:17870118-17872219 Octopus vulgaris genome assembly, chromosome: 5';
+// Octopus vulgaris genome, chromosome 5 (the record named in dna.html)
 const SEQUENCE_START = 17870118;
 const SEQUENCE =
     'GAACCAATTATTGATATTAATTTATTTCTCTAATTGATCTTTAATTGCCCGTCAATAAATCCATATGATT' +
@@ -96,19 +95,6 @@ const BASE_COLORS = Object.fromEntries(
 const COMPLEMENT = { A: 'T', T: 'A', G: 'C', C: 'G' };
 const isPurine = (base) => base === 'A' || base === 'G';
 const mod = (n, m) => ((n % m) + m) % m;
-
-function createFastaFooter() {
-    const footer = document.createElement('div');
-    footer.className = 'fasta-header';
-    const title = document.createElement('span');
-    title.className = 'fasta-title';
-    title.textContent = FASTA_HEADER;
-    const readout = document.createElement('span');
-    readout.className = 'fasta-readout';
-    footer.append(title, readout);
-    document.body.appendChild(footer);
-    return readout;
-}
 
 function createHelix(THREE, container, readout) {
     const A = CONFIG.pixelsPerAngstrom;
@@ -503,7 +489,7 @@ function createHelix(THREE, container, readout) {
 
 const container = document.querySelector('.dna-container');
 if (container) {
-    const readout = createFastaFooter();
+    const readout = document.querySelector('.fasta-readout');
     const wideEnough = window.matchMedia(`(min-width: ${CONFIG.hiddenBelow}px)`);
 
     // Phones never show the helix, so they never download three.js
@@ -514,7 +500,8 @@ if (container) {
             const THREE = await import('./vendor/three.module.min.js');
             createHelix(THREE, container, readout);
         } catch (error) {
-            console.warn('DNA helix could not start:', error);
+            console.warn('DNA helix could not start, using the CSS version:', error);
+            container.classList.add('dna-fallback');
         }
     };
     wideEnough.addEventListener('change', start);

@@ -339,6 +339,33 @@
     background: transparent;
 }
 
+/* CSS-only helix, for when JavaScript or WebGL is unavailable. The strip is two
+   turns of the helix and moves up by exactly one strip per cycle. */
+.no-js .dna-container,
+.dna-fallback {
+    overflow: hidden;
+}
+
+.no-js .dna-container::before,
+.dna-fallback::before {
+    content: "";
+    display: block;
+    height: calc(100% + 315px);
+    background: url("../images/dna-fallback.svg") repeat-y 0 0 / 124px 315px;
+    animation: dna-scroll 15.4s linear infinite;
+}
+
+@keyframes dna-scroll {
+    to { transform: translateY(-315px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .no-js .dna-container::before,
+    .dna-fallback::before {
+        animation: none;
+    }
+}
+
 .dna-label {
     position: absolute;
     left: 0;
