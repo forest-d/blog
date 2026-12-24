@@ -5,17 +5,18 @@
 <!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
     <head>
         <meta charset="utf-8">
+        <script>document.documentElement.classList.remove('no-js');</script>
         <title>    uv
 </title>
         <meta name="description" content="">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link href='https://fonts.googleapis.com/css?family=Gentium+Book+Basic|Merriweather:400,300' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Gentium+Book+Basic|Merriweather:400,300,700' rel='stylesheet' type='text/css'>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
         <link rel="stylesheet" href="https://forestdussault.com/theme/css/cid.css">
         <link rel="stylesheet" href="https://forestdussault.com/theme/css/custom.css">
         <link href="https://forestdussault.com/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="Forest's Blog Atom Feed" />
     </head>
-    <body>
+    <body class="has-fasta">
         <!--[if lt IE 7]>
             <p class="chromeframe">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">activate Google Chrome Frame</a> to improve your experience.</p>
         <![endif]-->
@@ -23,14 +24,18 @@
             <div class="container">
 
 <header class="blog-header">
-    <h1><a href="https://forestdussault.com">Forest's Blog</a></h1>
+    <h1><a href="https://forestdussault.com/">Forest's Blog</a></h1>
     <p></p>
-    <nav>
-        <a href="https://forestdussault.com/">INDEX</a>
-        <a href="https://forestdussault.com/archives">ARCHIVES</a>
-        <a href="https://forestdussault.com/categories">CATEGORIES</a>
-    </nav>
 </header>
+
+<div class="dna-container"></div>
+<div class="fasta-header">
+    <span class="fasta-title">&gt;emb|OX597818.1|:17870118-17872219 Octopus vulgaris genome assembly, chromosome: 5</span>
+    <span class="fasta-readout"></span>
+</div>
+    <a class="back-link" href="https://forestdussault.com/" aria-label="Back to all posts">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4M11 4.5L3.5 12L11 19.5"/></svg>
+    </a>
 
     <div class="post">
 
@@ -108,12 +113,10 @@ uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </s
             <li><a href="mailto:forestdussault@gmail.com" rel="nofollow"><i class="fas fa-envelope"></i></a></li>
     </ul>
 
-    <p class="disclaimer">
-    </p>
 </footer>
             </div>
     <script src="https://forestdussault.com/theme/js/image-captions.js"></script>
-    <script src="https://forestdussault.com/theme/js/dna-helix.js"></script>
+    <script type="module" src="https://forestdussault.com/theme/js/dna-helix.js"></script>
     <script src="https://forestdussault.com/theme/js/audio-player.js"></script>
     </body>
 </html>
