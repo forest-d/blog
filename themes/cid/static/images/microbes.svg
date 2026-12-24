@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- 124x36 silhouettes behind the post dates. The outline color comes from the page. -->
+<symbol id="e-coli" viewBox="0 0 124 36" overflow="visible">
+<!-- Escherichia coli -->
+<path class="line" d="M96 14C96.4 14 97.5 14 98.3 14.2C99.1 14.3 100 14.9 100.8 14.9C101.6 15 102.3 15.1 103 14.6C103.6 14.1 104.1 12.9 104.7 12C105.2 11.1 105.7 10.1 106.4 9.4C107 8.8 107.6 8.2 108.3 8.1C109 7.9 109.9 8.1 110.7 8.4C111.5 8.8 112.5 9.5 113.3 10C114.2 10.5 115.1 11.2 116 11.6C116.8 11.9 117.6 12.1 118.3 11.9C119.1 11.8 119.7 11.2 120.3 10.6C120.9 9.9 121.7 8.4 122 8M96 22C96.3 22.2 97.4 22.7 98 23.2C98.7 23.7 99.2 24.6 99.9 24.9C100.6 25.3 101.2 25.7 102 25.6C102.8 25.4 103.8 24.5 104.7 24C105.5 23.5 106.5 22.8 107.3 22.4C108.1 22.1 109 21.9 109.7 22.1C110.4 22.2 111 22.8 111.6 23.4C112.3 24.1 112.8 25.1 113.3 26C113.9 26.9 114.4 27.9 115 28.6C115.6 29.2 116.3 29.8 117 29.9C117.7 30.1 118.5 29.9 119.4 29.6C120.2 29.2 121.6 28.3 122 28" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="5" width="96" height="26" rx="13"/>
+</symbol>
+<symbol id="paramecium" viewBox="0 0 124 36" overflow="visible">
+<!-- Paramecium -->
+<path class="line" d="M14.3 9.8l-0.9 -4.6M24.9 6.8l0.8 -4.6M36 6l1.3 -4.5M47 6.7l1.9 -4.3M57 7.8l1.6 -4.4M68.6 7.7l0.9 -4.6M78.7 6.6l0.9 -4.6M90.9 6.1l1.6 -4.4M101.6 7.2l2.2 -4.2M111.2 10.8l3.8 -2.8M115.3 20.4l3.2 3.4M107 27l0.4 4.7M96.3 29.8l-0.7 4.6M86 30.9l-1.1 4.6M74 31.4l-1.3 4.5M65.1 31.5l-1.3 4.5M53 31.4l-1.4 4.5M42.2 31.1l-1.6 4.4M30.5 30.2l-1.9 4.3M19.2 28.1l-2.6 3.9M10 22.8l-4.4 1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 18C8 15 11.3 11 16 9C20.7 7 28.3 6.2 36 6C43.7 5.8 53.3 8 62 8C70.7 8 80.3 5.8 88 6C95.7 6.2 103.3 7 108 9C112.7 11 116.2 15 116 18C115.8 21 112.3 24.8 107 27C101.7 29.2 95.2 30.3 84 31C72.8 31.7 51.3 31.7 40 31C28.7 30.3 21.3 29.2 16 27C10.7 24.8 8 21 8 18Z"/>
+</symbol>
+<symbol id="bacteriophage" viewBox="0 0 124 36" overflow="visible">
+<!-- T4 bacteriophage -->
+<path class="line" d="M111 18L107 5L121 2M111 18L107 31L121 34" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="96" y="14.5" width="16" height="7" rx="1"/><path d="M2 18L12 4H88L98 18L88 32H12Z"/>
+</symbol>
+<symbol id="amoeba" viewBox="0 0 124 36" overflow="visible">
+<!-- Amoeba -->
+<path d="M3 12C3.2 10.2 9.8 9.7 14 9C18.2 8.3 24 9.2 28 8C32 6.8 34.7 2.3 38 2C41.3 1.7 42.7 5.2 48 6C53.3 6.8 63.3 7.5 70 7C76.7 6.5 83.2 3 88 3C92.8 3 94.3 6.5 99 7C103.7 7.5 112.3 5.2 116 6C119.7 6.8 121.7 10 121 12C120.3 14 112.3 15.5 112 18C111.7 20.5 119.3 24.8 119 27C118.7 29.2 114.8 30.8 110 31C105.2 31.2 96 27.5 90 28C84 28.5 78.7 33.8 74 34C69.3 34.2 67.7 29.7 62 29C56.3 28.3 46.7 29.2 40 30C33.3 30.8 26.8 34.2 22 34C17.2 33.8 12.5 31.3 11 29C9.5 26.7 14.3 22.8 13 20C11.7 17.2 2.8 13.8 3 12Z"/>
+</symbol>
+<symbol id="diatom" viewBox="0 0 124 36" overflow="visible">
+<!-- Pennate diatom -->
+<path d="M3 18C20 0 104 0 121 18C104 36 20 36 3 18Z"/>
+</symbol>
+<symbol id="euglena" viewBox="0 0 124 36" overflow="visible">
+<!-- Euglena -->
+<path class="line" d="M102 14C102.3 14 103.2 14 103.9 14.2C104.5 14.3 105.3 14.9 105.9 14.9C106.5 15 107.1 15 107.6 14.5C108.1 14 108.3 12.8 108.7 12C109 11.2 109.3 10.1 109.7 9.5C110.1 8.8 110.6 8.3 111.1 8.1C111.7 8 112.4 8.2 113.1 8.5C113.8 8.8 114.6 9.5 115.3 10C116.1 10.5 116.9 11.2 117.6 11.5C118.3 11.8 119 12 119.5 11.9C120.1 11.7 120.5 11.2 120.9 10.5C121.4 9.9 121.8 8.4 122 8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 28C0.8 26.5 5.2 22.2 8 19C10.8 15.8 12.7 11.4 18 9C23.3 6.6 29 5.2 40 4.5C51 3.8 73.7 3.2 84 4.5C94.3 5.8 99 8.9 102 12C105 15.1 105 19.8 102 23C99 26.2 94.3 29.5 84 31C73.7 32.5 50.7 32.2 40 32C29.3 31.8 25.2 30.7 20 30C14.8 29.3 12.2 28.3 9 28C5.8 27.7 1.2 29.5 1 28Z"/>
+</symbol>
+<symbol id="streptococcus" viewBox="0 0 124 36" overflow="visible">
+<!-- Streptococcus -->
+<circle cx="24" cy="19.5" r="13"/><circle cx="43" cy="18" r="13"/><circle cx="62" cy="17" r="13"/><circle cx="81" cy="18" r="13"/><circle cx="100" cy="19.5" r="13"/><circle cx="24" cy="19.5" r="11.5" stroke="none"/><circle cx="43" cy="18" r="11.5" stroke="none"/><circle cx="62" cy="17" r="11.5" stroke="none"/><circle cx="81" cy="18" r="11.5" stroke="none"/><circle cx="100" cy="19.5" r="11.5" stroke="none"/>
+</symbol>
+<symbol id="tardigrade" viewBox="0 0 124 36" overflow="visible">
+<!-- Tardigrade -->
+<rect x="28" y="-4" width="10" height="16" rx="5" transform="rotate(-14 33 4)"/><rect x="52" y="-5" width="10" height="16" rx="5" transform="rotate(0 57 3)"/><rect x="76" y="-4" width="10" height="16" rx="5" transform="rotate(14 81 4)"/><rect x="106" y="-2" width="10" height="16" rx="5" transform="rotate(58 111 6)"/><rect x="28" y="24" width="10" height="16" rx="5" transform="rotate(14 33 32)"/><rect x="52" y="25" width="10" height="16" rx="5" transform="rotate(0 57 33)"/><rect x="76" y="24" width="10" height="16" rx="5" transform="rotate(-14 81 32)"/><rect x="106" y="22" width="10" height="16" rx="5" transform="rotate(-58 111 30)"/><path d="M22 9C15 5 2 8 2 18C2 28 15 31 22 27Q33 33 45 28Q57 34 69 28Q81 33 92 28C104 32 116 27 116 18C116 9 104 4 92 8Q81 3 69 8Q57 2 45 8Q33 3 22 9Z" stroke-linejoin="round"/><circle cx="11" cy="13.5" r="0.5"/><circle cx="11" cy="22.5" r="0.5"/>
+</symbol>
+<symbol id="ceratium" viewBox="0 0 124 36" overflow="visible">
+<!-- Ceratium, a horned dinoflagellate -->
+<path d="M1 16L20 11C30 4 44 3 60 3C78 3 90 4 98 8C106 8 114 5 122 1C120 9 114 14 107 18C113 22 117 27 119 35C110 34 102 31 96 29C86 33 74 33 60 33C44 33 30 32 20 24L1 19Z" stroke-linejoin="round"/>
+</symbol>
+<symbol id="vorticella" viewBox="0 0 124 36" overflow="visible">
+<!-- Vorticella -->
+<path class="line" d="M7 10L1 7M6 18H-1M7 26L1 29" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path class="line" d="M99 18C99.1 18.1 99.5 18.1 99.8 18.3C100 18.5 100.3 18.9 100.5 19.2C100.8 19.4 101 19.8 101.3 20C101.6 20.2 101.8 20.4 102.1 20.3C102.3 20.3 102.6 20.1 102.8 19.7C103.1 19.3 103.3 18.7 103.6 18C103.9 17.3 104.1 16.4 104.4 15.7C104.6 14.9 104.9 14.1 105.1 13.7C105.4 13.2 105.6 13 105.9 13C106.2 13 106.4 13.3 106.7 13.7C106.9 14.1 107.2 14.8 107.4 15.5C107.7 16.2 107.9 17.2 108.2 18C108.5 18.8 108.7 19.8 109 20.5C109.2 21.2 109.5 21.9 109.7 22.3C110 22.7 110.2 23 110.5 23C110.8 23 111 22.7 111.3 22.3C111.5 21.9 111.8 21.2 112 20.5C112.3 19.8 112.5 18.8 112.8 18C113.1 17.2 113.3 16.2 113.6 15.5C113.8 14.8 114.1 14.1 114.3 13.7C114.6 13.3 114.8 13 115.1 13C115.4 13 115.6 13.3 115.9 13.7C116.1 14.1 116.4 14.8 116.6 15.5C116.9 16.2 117.1 17.2 117.4 18C117.7 18.8 117.9 19.8 118.2 20.5C118.4 21.2 118.7 21.9 118.9 22.3C119.2 22.7 119.4 23 119.7 23C120 23 120.2 22.7 120.5 22.3C120.7 21.9 121 21.2 121.2 20.5C121.5 19.8 121.9 18.4 122 18" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 2C16 6 26 4 44 4C72 3 92 8 99 18C92 28 72 33 44 32C26 32 16 30 9 34C6 24 6 12 9 2Z" stroke-linejoin="round"/>
+</symbol>
+<symbol id="rotifer" viewBox="0 0 124 36" overflow="visible">
+<!-- Rotifer -->
+<path class="line" d="M5 6L0 2M3 12H-2M3 24H-2M5 30L0 34M110 18L122 9M110 18L122 27" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 18C2 17 1 5 12 4C20 3 24 6 32 5C52 2 82 4 96 10L112 15V21L96 26C82 32 52 34 32 31C24 30 20 33 12 32C1 31 2 19 13 18Z" stroke-linejoin="round"/>
+</symbol>
+</svg>

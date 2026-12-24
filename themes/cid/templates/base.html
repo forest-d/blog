@@ -37,7 +37,7 @@
                 {% endif %}
             {% endif %}
         {% endif %}
-        <link href='https://fonts.googleapis.com/css?family=Gentium+Book+Basic|Merriweather:400,300' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Gentium+Book+Basic|Merriweather:400,300,700' rel='stylesheet' type='text/css'>
         {% block stylesheets %}
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
         <link rel="stylesheet" href="{{ SITEURL }}/theme/css/cid.css">
@@ -50,7 +50,7 @@
         <link href="{{ FEED_DOMAIN }}/{{ FEED_ALL_RSS }}" type="application/rss+xml" rel="alternate" title="{{ SITENAME }} RSS Feed" />
         {% endif %}
     </head>
-    <body>
+    <body class="{% block body_class %}{% endblock body_class %}">
         <!--[if lt IE 7]>
             <p class="chromeframe">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">activate Google Chrome Frame</a> to improve your experience.</p>
         <![endif]-->
@@ -69,7 +69,7 @@
         {% endblock container %}
         {% include "ga.html" %}
     <script src="{{ SITEURL }}/theme/js/image-captions.js"></script>
-    <script src="{{ SITEURL }}/theme/js/dna-helix.js"></script>
+    <script type="module" src="{{ SITEURL }}/theme/js/dna-helix.js"></script>
     <script src="{{ SITEURL }}/theme/js/audio-player.js"></script>
     </body>
 </html>
